@@ -13,4 +13,5 @@ Hi! I'm a first-year IT student at the Cambodia Academy of Digital Technology (C
 - Google Scholar: Helped find academic papers and reliable research sources.
 - GitHub: Organized and presented my learning portfolio.
 ## Contact
-A professional link only ( for example your Linkin page ).
+- LinkedIn: www.linkedin.com/in/sok-visal-342733458
+
