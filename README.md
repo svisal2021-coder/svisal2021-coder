@@ -9,6 +9,8 @@ Hi! I'm a first-year IT student at the Cambodia Academy of Digital Technology (C
 - How to use AI tools for productivity and research
 ## Tools I used 
 - Zotero: saved and cited sources
-- (one line per tool)
+- ChatGPT: Assisted with learning, brainstorming, research, and understanding complex topics.
+- Google Scholar: Helped find academic papers and reliable research sources.
+- GitHub: Organized and presented my learning portfolio.
 ## Contact
 A professional link only ( for example your Linkin page ).
