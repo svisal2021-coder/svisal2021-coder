@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**svisal2021-coder/svisal2021-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My Digital Literacy & AI Portfolio
+## About me
+Hi! I'm a first-year IT student at the Cambodia Academy of Digital Technology (CADT), interested in technology, artificial intelligence, and digital innovation. This portfolio showcases what I have learned about digital literacy, AI tools, and using technology responsibly for learning and research.
+## What I learned
+- How to verify AI output
+- How to create AI promt
+- How to put citation in research
+- How to use AI tools for leaning and research
+- How to use AI tools for productivity and research
+## Tools I used 
+- Zotero: saved and cited sources
+- (one line per tool)
+## Contact
+A professional link only ( for example your Linkin page ).
